@@ -1,0 +1,121 @@
+<title>Polyspin Privacy Policy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: a single readable column with a compact header band; sections divided by thin rules, no cards. */
+:root {
+  --bg: #f6f6fb;
+  --surface: #ffffff;
+  --fg: #1b1e2b;
+  --muted: #5d6283;
+  --line: #dcdfee;
+  --accent: #5b47e0;
+  --mint: #0a8f6e;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1020; --surface: #171a30; --fg: #eceefb; --muted: #9da2c6;
+    --line: #2a2e50; --accent: #a093ff; --mint: #2ee6b6; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1020; --surface: #171a30; --fg: #eceefb; --muted: #9da2c6;
+  --line: #2a2e50; --accent: #a093ff; --mint: #2ee6b6; color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.0625rem/1.65 var(--font-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 42rem; margin: 0 auto; padding-block: 2.5rem 4rem; display: grid; gap: 2rem; }
+
+header { display: grid; gap: .75rem; padding-bottom: 1.75rem; border-bottom: 1px solid var(--line); }
+.mark { display: flex; align-items: center; gap: .6rem; color: var(--muted); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.mark svg { width: 28px; height: 28px; flex: none; }
+h1 { font: 700 clamp(2rem, 6vw, 2.75rem)/1.1 var(--font-display); margin: 0; text-wrap: balance; }
+.meta { color: var(--muted); margin: 0; }
+.summary { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.25rem; margin: .5rem 0 0; }
+.summary strong { color: var(--fg); }
+
+section { display: grid; gap: .6rem; }
+h2 { font: 600 1.35rem/1.25 var(--font-display); margin: 0; text-wrap: balance; }
+p, ul { margin: 0; }
+ul { padding-left: 1.25rem; display: grid; gap: .35rem; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.contact { font-weight: 700; color: var(--mint); word-break: break-all; }
+footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 1.25rem; }
+</style>
+
+<main>
+  <header>
+    <div class="mark">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <polygon points="16,3 27.3,9.5 27.3,22.5 16,29 4.7,22.5 4.7,9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" opacity=".6"/>
+        <path d="M16 3 L27.3 9.5 L27.3 16" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="27.3" cy="16" r="3.4" fill="var(--mint)"/>
+      </svg>
+      Polyspin: Idle Orbits
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Developer: Sully · Effective 22 October 2026</p>
+    <p class="summary"><strong>In short:</strong> Polyspin has no accounts and the developer collects no personal data. Your progress stays on your device. The game shows an ad only when you choose to watch one for a boost, and those ads come from Unity's LevelPlay service, which handles some device data as described below.</p>
+  </header>
+
+  <section>
+    <h2>Who we are</h2>
+    <p>Polyspin is an idle game for Android made by an independent developer, Sully ("we"). You can contact us about this policy or your data at <span class="contact">polyspingame@gmail.com</span>.</p>
+  </section>
+
+  <section>
+    <h2>What stays on your device</h2>
+    <p>The game saves your progress (coins, upgrades, gems, prisms, goals and stats) and your settings (sound, vibration, number format and your ad choice) in the app's own storage on your device. This data is never sent to us. Uninstalling the game, or using <em>More → Reset progress</em>, deletes your progress.</p>
+  </section>
+
+  <section>
+    <h2>Ads</h2>
+    <p>Polyspin offers an optional ×2 income boost in return for watching a rewarded video ad. Ads are delivered by <strong>Unity LevelPlay</strong> (Unity Technologies, including ironSource) and the ad networks it works with, such as Unity Ads. When the game requests or shows an ad, these partners may collect:</p>
+    <ul>
+      <li>your device's advertising ID and basic device information (model, operating system, language, screen size);</li>
+      <li>your IP address, from which an approximate location can be inferred;</li>
+      <li>information about the ads you see and interact with.</li>
+    </ul>
+    <p>They use this to deliver and measure ads, prevent fraud, and, only if you allow it, show ads more relevant to you. Their use of this data is covered by <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity's Game Player and App User Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>Personalized ads:</strong> on first launch the game asks whether ad partners may personalize ads. You can change this at any time with the <em>Personalized ads</em> switch in the More tab. If you decline, you see the same number of ads, just not personalized, and we also tell our ad partners not to sell your data.</li>
+      <li><strong>Advertising ID:</strong> you can delete or reset your device's advertising ID in Android Settings → Google → Ads.</li>
+      <li><strong>Not watching ads:</strong> ads are always optional. The game is fully playable without them.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>Polyspin is not directed at children under 13, and we do not knowingly collect data from them. The game tells its ad partners that it is not a child-directed app.</p>
+  </section>
+
+  <section>
+    <h2>Your rights</h2>
+    <p>Depending on where you live (for example under UK or EU GDPR, or California law), you may have rights to access, correct or delete personal data and to object to its use. We hold no personal data about you ourselves. For data held by our ad partners, use the choices above or contact Unity through its privacy policy. If you have a question or request, email us at <span class="contact">polyspingame@gmail.com</span> and we will help.</p>
+  </section>
+
+  <section>
+    <h2>Other services</h2>
+    <p>You download Polyspin through Google Play, which handles its own data under Google's privacy policy. We don't use analytics services or share data with anyone else.</p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, we will update it on this page and change the effective date above. Significant changes will also be mentioned in the game's update notes.</p>
+  </section>
+
+  <footer>Polyspin: Idle Orbits · com.sully12312.polyspin</footer>
+</main>
